@@ -1,7 +1,7 @@
 # Usb over IP from raspberry
 
 ## Server
-* `apt-get install linux-tools-generic`
+* `apt-get install linux-tools-generic` (Depending on what you run it on)
 * `modprobe usbip_host`
 * `sudo echo 'usbip_host' >> /etc/modules`
 
