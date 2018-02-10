@@ -34,3 +34,6 @@
 * `usbip attach -r $remote_host -b 1-1.3`
 * `usbip attach -r $remote_host -b 1-1.4`
 * `usbip attach -r $remote_host -b 1-1.5`
+
+Another take at it...
+https://community.home-assistant.io/t/rpi-as-z-wave-zigbee-over-ip-server-for-hass/23006
