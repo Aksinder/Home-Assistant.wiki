@@ -1,7 +1,7 @@
 # Usb over IP from raspberry
 
 ## Server
-* `apt-get install linux-tools-generic` (Depending on what you run it on)
+* `apt-get install usbip`
 * `modprobe usbip_host`
 * `sudo echo 'usbip_host' >> /etc/modules`
 
@@ -25,7 +25,7 @@
 
 ***
 
-## Client
+## Client (Ubuntu)
 * `apt-get install linux-tools-generic`
 * `modprobe vhci-hcd`
 * `echo 'vhci-hcd' >> /etc/modules`
@@ -34,6 +34,3 @@
 * `usbip attach -r $remote_host -b 1-1.3`
 * `usbip attach -r $remote_host -b 1-1.4`
 * `usbip attach -r $remote_host -b 1-1.5`
-
-Another take at it:
-https://3mdeb.com/os-dev/linux-rpi-and-usb-over-ip-updated/
