@@ -1,6 +1,6 @@
 # Usb over IP from raspberry
 
-## Server
+## Server (Raspberry Pi3)
 * `apt-get install usbip`
 * `modprobe usbip_host`
 * `sudo echo 'usbip_host' >> /etc/modules`
