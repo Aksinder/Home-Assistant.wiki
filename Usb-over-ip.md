@@ -1,6 +1,6 @@
 # Usb over IP from raspberry
 
-## Client
+## Server
 * `apt-get install linux-tools-generic`
 * `modprobe usbip_host`
 * `sudo echo 'usbip_host' >> /etc/modules`
@@ -25,7 +25,7 @@
 
 ***
 
-## Server
+## Client
 * `apt-get install linux-tools-generic`
 * `modprobe vhci-hcd`
 * `echo 'vhci-hcd' >> /etc/modules`
