@@ -37,3 +37,6 @@
 
 Another take at it...
 https://community.home-assistant.io/t/rpi-as-z-wave-zigbee-over-ip-server-for-hass/23006
+
+Or use ser2net and socat...
+https://community.openhab.org/t/share-z-wave-dongle-over-ip-usb-over-ip-using-ser2net-socat-guide/34895
