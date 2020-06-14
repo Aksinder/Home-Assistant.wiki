@@ -26,8 +26,9 @@
 ***
 
 ## Client (Ubuntu)
-* `apt-get install linux-tools-generic`
-* `modprobe vhci-hcd`
+* `sudo apt-get install linux-tools-generic`
+* `sudo apt install linux-tools-common`
+* `sudo modprobe vhci-hcd`
 * `echo 'vhci-hcd' >> /etc/modules`
 
 * `usbip list -r $remote_host`
