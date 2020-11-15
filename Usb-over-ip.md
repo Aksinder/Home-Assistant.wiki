@@ -1,3 +1,5 @@
+Now followed this guide: https://derushadigital.com/other%20projects/2019/02/19/RPi-USBIP-ZWave.html
+
 # Usb over IP from raspberry
 
 ## Server (Raspberry Pi3)
